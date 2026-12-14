@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elena Borichevskaya — notariell beglaubigte Übersetzungen ins Englische und Deutsche</title>
+    <meta name="description" content="Übersetzerin im Gebiet Brest, Belarus: aus dem Belarussischen und Russischen ins Englische und Deutsche sowie zwischen Russisch und Belarussisch. Übersetzungen von Dokumenten für die notarielle Beglaubigung.">
+    <link rel="canonical" href="https://example.com/de/">
+    <link rel="alternate" hreflang="ru" href="https://example.com/">
+    <link rel="alternate" hreflang="en" href="https://example.com/en/">
+    <link rel="alternate" hreflang="de" href="https://example.com/de/">
+    <link rel="alternate" hreflang="x-default" href="https://example.com/">
+    <meta property="og:title" content="Elena Borichevskaya — notariell beglaubigte Übersetzungen ins Englische und Deutsche">
+    <meta property="og:description" content="Übersetzerin im Gebiet Brest, Belarus: aus dem Belarussischen und Russischen ins Englische und Deutsche sowie zwischen Russisch und Belarussisch. Übersetzungen von Dokumenten für die notarielle Beglaubigung.">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:type" content="website">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#FAF9F6',
+                        ink: '#0F172A',
+                        'ink-muted': '#475569',
+                        gold: '#B08D57',        // только декор (контраст 2.9:1)
+                        'gold-text': '#7F6136', // текст на светлом (5.4:1)
+                        'gold-soft': '#D9BE8E', // текст на тёмном
+                        'gold-light': '#F4EFE6',
+                        line: '#E7E2D8',
+                        'line-strong': '#D9D2C3', // декоративные рамки
+                        control: '#948A78',       // рамки полей и кнопок выбора (3.4:1)
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Manrope"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        editorial: '0 18px 40px -18px rgba(15, 23, 42, 0.25)',
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        [data-toggle].hidden { display: none !important; } /* переключаемые скриптом блоки скрыты и без Tailwind CDN */
+        body { background: #FAF9F6; color: #0F172A; font-family: 'Manrope', sans-serif; -webkit-font-smoothing: antialiased; }
+        .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s cubic-bezier(.16,1,.3,1), transform .6s cubic-bezier(.16,1,.3,1); }
+        .js .reveal.visible { opacity: 1; transform: none; }
+        @media print {
+            .js .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+            .js .faq-content { grid-template-rows: 1fr !important; transition: none; }
+            .js .faq-item .faq-inner { visibility: visible !important; }
+            header { position: static !important; }
+            main { padding-top: 0 !important; }
+            .no-print, .faq-icon { display: none !important; }
+            body { padding-bottom: 0 !important; }
+        }
+        #dropzone:focus-within { outline: 2px solid #7F6136; outline-offset: 2px; }
+        @media (prefers-reduced-motion: reduce) {
+            .js .reveal { opacity: 1; transform: none; transition: none; }
+            html { scroll-behavior: auto; }
+        }
+        .faq-content { display: grid; }
+        .js .faq-content { grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
+        .faq-item.active .faq-content { grid-template-rows: 1fr; }
+        .faq-inner { overflow: hidden; }
+        .js .faq-item:not(.active) .faq-inner { visibility: hidden; transition: visibility 0s .3s; }
+        html:not(.js) .faq-icon { display: none; }
+        .faq-item.active .faq-icon-v { display: none; } /* открыт — «минус», закрыт — «плюс» */
+        .chip[aria-pressed="true"] { background: #0F172A; border-color: #0F172A; color: #FAF9F6; }
+        .chip[aria-pressed="true"] .chip-price { color: #D9BE8E; }
+        .urgency input:checked + span { border-color: #0F172A; box-shadow: inset 0 0 0 1px #0F172A; background: #FAF9F6; }
+        .urgency input:focus-visible + span { outline: 2px solid #7F6136; outline-offset: 2px; }
+        html:not(.js) #mobile-menu-btn { display: none !important; }
+        :focus-visible { outline: 2px solid #7F6136; outline-offset: 2px; }
+        @media (max-width: 1023px) { body { padding-bottom: calc(136px + env(safe-area-inset-bottom)); } }
+        body.typing .mobile-bar { display: none; }
+        /* Гильош на первом экране: справа, растворяется к тексту слева */
+        .guilloche { width: 1100px; height: 1100px; max-width: none; right: -260px; top: -220px; opacity: .55; } /* как в макете */
+        .guilloche-fade { background: linear-gradient(90deg, #FAF9F6 0%, rgba(250,249,246,.92) 42%, rgba(250,249,246,0) 75%); }
+        @media (max-width: 1023px) {
+            .guilloche { width: 760px; height: 760px; right: -330px; top: -120px; opacity: .4; }
+            .guilloche-fade { background: linear-gradient(90deg, rgba(250,249,246,.96) 0%, rgba(250,249,246,.85) 55%, rgba(250,249,246,.3)); }
+        }
+        @media print { .guilloche, .guilloche-fade { display: none !important; } }
+    </style>
+</head>
+<body class="selection:bg-gold/20">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:bg-ink focus:text-paper focus:px-4 focus:py-2 focus:rounded-lg">Zum Inhalt springen</a>
+
+    <!-- ==================== ШАПКА ==================== -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-paper/90 backdrop-blur-md border-b border-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-[72px] gap-4">
+                <a href="#" class="flex flex-col min-w-0">
+                    <span class="font-serif text-[17px] sm:text-xl font-semibold leading-tight whitespace-nowrap">Elena Borichevskaya</span>
+                    <span class="hidden sm:block text-[13px] text-gold-text font-semibold">Notariell beglaubigte Übersetzungen</span>
+                </a>
+
+                <nav aria-label="Hauptmenü" class="hidden lg:flex items-center gap-7 text-[15px] font-medium text-ink">
+                    <a href="#services" class="hover:text-gold-text transition-colors">Dokumente</a>
+                    <a href="#calculator" class="hover:text-gold-text transition-colors">Preise</a>
+                    <a href="#process" class="hover:text-gold-text transition-colors">Ablauf</a>
+                    <a href="#faq" class="hover:text-gold-text transition-colors">Fragen</a>
+                    <a href="#contacts" class="hover:text-gold-text transition-colors">Kontakt</a>
+                </nav>
+
+                <div class="flex items-center gap-2 sm:gap-4">
+                    <nav aria-label="Sprache der Website" class="flex items-center rounded-lg border border-line-strong bg-white p-0.5 text-[13px] font-semibold">
+                        <a href="../index.html" hreflang="ru" lang="ru" aria-current="false" title="Русский" class="px-2 sm:px-2.5 py-1.5 rounded-md aria-[current=page]:bg-ink aria-[current=page]:text-paper hover:text-gold-text aria-[current=page]:hover:text-paper">RU</a>
+                        <a href="../en/index.html" hreflang="en" lang="en" aria-current="false" title="English" class="px-2 sm:px-2.5 py-1.5 rounded-md aria-[current=page]:bg-ink aria-[current=page]:text-paper hover:text-gold-text aria-[current=page]:hover:text-paper">EN</a>
+                        <a href="../de/index.html" hreflang="de" lang="de" aria-current="page" title="Deutsch" class="px-2 sm:px-2.5 py-1.5 rounded-md aria-[current=page]:bg-ink aria-[current=page]:text-paper hover:text-gold-text aria-[current=page]:hover:text-paper">DE</a>
+                    </nav>
+                    <a href="tel:+375293945752" class="hidden xl:inline text-[15px] font-bold whitespace-nowrap">+375 29 394 57 52</a>
+                    <button id="mobile-menu-btn" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-11 h-11 -mr-2 flex items-center justify-center rounded-lg hover:bg-black/5">
+                        <svg id="menu-icon-open" data-toggle class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                        <svg id="menu-icon-close" data-toggle class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" data-toggle class="hidden lg:hidden bg-white border-b border-line px-4 pt-2 pb-5 shadow-xl">
+            <nav aria-label="Mobiles Menü" class="flex flex-col text-base font-medium">
+                <a href="#services" class="mobile-nav-link px-3 py-3 rounded-lg hover:bg-paper">Dokumente</a>
+                <a href="#calculator" class="mobile-nav-link px-3 py-3 rounded-lg hover:bg-paper">Preise</a>
+                <a href="#process" class="mobile-nav-link px-3 py-3 rounded-lg hover:bg-paper">Ablauf</a>
+                <a href="#faq" class="mobile-nav-link px-3 py-3 rounded-lg hover:bg-paper">Fragen</a>
+                <a href="#contacts" class="mobile-nav-link px-3 py-3 rounded-lg hover:bg-paper">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="pt-[72px]">
+
+        <!-- ==================== ПЕРВЫЙ ЭКРАН ==================== -->
+        <section class="relative overflow-hidden border-b border-line py-14 sm:py-20 lg:py-24">
+            <!-- Гильош — тонкий узор, как на дипломах и гербовой бумаге. Только декор. -->
+            <img src="../guilloche.svg" alt="" aria-hidden="true" class="guilloche pointer-events-none select-none absolute" width="1100" height="1100">
+            <div class="guilloche-fade pointer-events-none absolute inset-0" aria-hidden="true"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <div class="lg:col-span-7 flex flex-col gap-7">
+                    <h1 class="font-serif text-[2.2rem] leading-[1.1] sm:text-5xl lg:text-[3.4rem] font-medium tracking-tight max-w-[14em]">Notariell beglaubigte Übersetzung von Dokumenten ins Englische und Deutsche</h1>
+                    <p class="text-base sm:text-lg text-ink-muted leading-relaxed max-w-xl">Aus dem Belarussischen und Russischen sowie zwischen Russisch und Belarussisch. Schicken Sie ein Foto Ihres Dokuments — während der Arbeitszeit nenne ich innerhalb von 20 Minuten Preis und Frist.</p>
+
+                    <div class="flex flex-col items-start gap-4">
+                        <a href="#contacts" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 min-h-[52px] bg-ink text-paper rounded-xl font-semibold hover:bg-ink/90 transition shadow-editorial">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                            Foto des Dokuments senden
+                        </a>
+                        <div class="flex flex-wrap items-center gap-3">
+                        <span class="w-full sm:w-auto text-[15px] text-ink-muted">oder schreiben Sie mir über</span>
+                        <a href="https://t.me/Plotniza" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 min-h-[44px] rounded-xl border border-line-strong bg-white font-semibold text-[15px] hover:border-ink transition">
+                            <svg class="w-[22px] h-[22px] text-[#229ED9]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                            Telegram
+                        </a>
+                        <a href="https://wa.me/375293945752" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 min-h-[44px] rounded-xl border border-line-strong bg-white font-semibold text-[15px] hover:border-ink transition">
+                            <svg class="w-[22px] h-[22px]" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#25D366"/><path d="M18.2 11.7a6.2 6.2 0 0 1-9.2 5.4L5.8 18l.9-3.1a6.2 6.2 0 1 1 11.5-3.2z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.6 9.3c.2-.4.4-.4.6-.4h.4c.1 0 .3 0 .4.3l.6 1.4c0 .2 0 .3-.1.4l-.4.5c-.1.1-.1.2 0 .4.3.6 1.2 1.6 2.2 2 .2.1.3.1.4 0l.5-.6c.1-.2.3-.2.4-.1l1.3.6c.2.1.3.2.3.3 0 .3-.1 1-.7 1.3-.5.3-1.4.4-3-.4-1.5-.8-2.6-2.3-2.9-3-.4-.8-.3-1.6 0-2.1z" fill="#fff"/></svg>
+                            WhatsApp
+                        </a>
+                        </div>
+                    </div>
+
+                    <dl class="grid grid-cols-3 border-t border-line pt-6 mt-1 max-w-[640px]">
+                        <div class="flex flex-col-reverse justify-end gap-1 pr-3 sm:pr-5">
+                            <dt class="text-[13px] sm:text-sm text-ink-muted">Übersetzung eines Passes</dt>
+                            <dd class="font-serif text-lg sm:text-2xl xl:text-[1.75rem] font-semibold leading-tight whitespace-nowrap">ab 40 BYN</dd>
+                        </div>
+                        <div class="flex flex-col-reverse justify-end gap-1 px-3 sm:px-5 border-l border-line">
+                            <dt class="text-[13px] sm:text-sm text-ink-muted">Standard; Eilauftrag — 1 Tag, +50 %</dt>
+                            <dd class="font-serif text-lg sm:text-2xl xl:text-[1.75rem] font-semibold leading-tight whitespace-nowrap">1–3 Tage</dd>
+                        </div>
+                        <div class="flex flex-col-reverse justify-end gap-1 pl-3 sm:pl-5 border-l border-line">
+                            <dt class="text-[13px] sm:text-sm text-ink-muted">Berufserfahrung</dt>
+                            <dd class="font-serif text-lg sm:text-2xl xl:text-[1.75rem] font-semibold leading-tight whitespace-nowrap">25+ Jahre</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Карточка переводчика: проверяемые факты вместо фото -->
+                <aside class="lg:col-span-5">
+                    <div class="bg-white border border-line rounded-2xl p-7 sm:p-9 shadow-editorial flex flex-col gap-5">
+                        <div>
+                            <p class="text-sm font-semibold text-gold-text">Übersetzerin</p>
+                            <p class="font-serif text-2xl sm:text-[1.7rem] font-semibold leading-snug mt-1">Elena Nikolaevna Borichevskaya</p>
+                        </div>
+                        <dl class="flex flex-col divide-y divide-line border-t border-line text-[15px]">
+                            <div class="flex flex-col gap-0.5 py-3"><dt class="text-[13px] text-ink-muted">Ausbildung</dt><dd class="font-semibold">Belarussische Staatliche Universität für Fremdsprachen</dd></div>
+                            <div class="flex flex-col gap-0.5 pt-3"><dt class="text-[13px] text-ink-muted">Ort</dt><dd class="font-semibold">Kleyniki, Gebiet Brest</dd></div>
+                        </dl>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ==================== УСЛУГИ ==================== -->
+        <section id="services" class="py-20 sm:py-24 bg-white border-b border-line scroll-mt-[72px]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-medium leading-tight mb-12 reveal">Welche Dokumente ich übersetze</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-x-10 gap-y-10 reveal">
+                    <article class="flex flex-col gap-4 border-t-2 border-ink pt-6">
+                        <h3 class="font-serif text-2xl font-semibold">Persönliche Dokumente</h3>
+                        <ul class="flex flex-wrap gap-2">
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Pässe</li>
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Personenstandsurkunden</li>
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Führungszeugnisse</li>
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Ausreisezustimmungen für Minderjährige</li>
+                        </ul>
+                    </article>
+                    <article class="flex flex-col gap-4 border-t-2 border-ink pt-6">
+                        <h3 class="font-serif text-2xl font-semibold">Ausbildung und Beruf</h3>
+                        <ul class="flex flex-wrap gap-2">
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Diplome mit Anlagen</li>
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Schulzeugnisse</li>
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Arbeitsbücher</li>
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Zertifikate</li>
+                        </ul>
+                    </article>
+                    <article class="flex flex-col gap-4 border-t-2 border-ink pt-6">
+                        <h3 class="font-serif text-2xl font-semibold">Wirtschaft und Recht</h3>
+                        <ul class="flex flex-wrap gap-2">
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Verträge und Satzungen</li>
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Vollmachten</li>
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Registerauszüge</li>
+                            <li class="px-3 py-1.5 rounded-full bg-paper border border-line text-sm">Gerichtsentscheidungen</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="mt-14 rounded-2xl bg-ink text-paper p-8 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center reveal">
+                    <h3 class="lg:col-span-4 font-serif text-3xl font-medium text-gold-soft">Sprachpaare</h3>
+                    <ul class="lg:col-span-8 flex flex-col">
+                        <li class="font-serif text-xl sm:text-2xl py-3 border-b border-white/15 last:border-0">Aus dem Belarussischen und Russischen ins Englische</li>
+                        <li class="font-serif text-xl sm:text-2xl py-3 border-b border-white/15 last:border-0">Aus dem Belarussischen und Russischen ins Deutsche</li>
+                        <li class="font-serif text-xl sm:text-2xl py-3 border-b border-white/15 last:border-0">Aus dem Russischen ins Belarussische und umgekehrt</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== КАЛЬКУЛЯТОР ==================== -->
+        <section id="calculator" class="py-20 sm:py-24 scroll-mt-[72px]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-10 reveal">
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-medium leading-tight">Was Ihre Übersetzung kostet</h2>
+                    <p class="text-base sm:text-lg text-ink-muted mt-4 leading-relaxed">Wählen Sie Dokument und Optionen — der Preis wird sofort berechnet. Den genauen Betrag nenne ich nach Ansicht des Fotos.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 reveal">
+                    <div class="lg:col-span-7 bg-white border border-line rounded-2xl p-6 sm:p-8 flex flex-col gap-7">
+                        <fieldset>
+                            <legend class="text-[15px] font-bold mb-3">Dokument</legend>
+                            <div class="flex flex-wrap gap-2" id="calc-docs">
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="passport" aria-pressed="false">Reisepass <span class="chip-price font-medium text-ink-muted">ab 40 BYN</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="civil" aria-pressed="false">Personenstandsurkunde <span class="chip-price font-medium text-ink-muted">ab 45 BYN</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="cert" aria-pressed="false">Bescheinigung <span class="chip-price font-medium text-ink-muted">ab 40 BYN</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="poa" aria-pressed="false">Vollmacht / Vertrag <span class="chip-price font-medium text-ink-muted">ab 70 BYN</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="diploma" aria-pressed="false">Diplom mit Anlage <span class="chip-price font-medium text-ink-muted">ab 90 BYN</span></button>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend class="text-[15px] font-bold mb-2">Zielsprache</legend>
+                            <p class="text-sm text-ink-muted mb-3" id="calc-langs-hint">Ins Englische und Deutsche — aus dem Belarussischen oder Russischen; ins Belarussische — aus dem Russischen; ins Russische — aus dem Belarussischen.</p>
+                            <div class="flex flex-wrap gap-2" id="calc-langs">
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-lang="en" aria-pressed="false" aria-describedby="calc-langs-hint">Englisch</button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-lang="de" aria-pressed="false" aria-describedby="calc-langs-hint">Deutsch</button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-lang="be" aria-pressed="false" aria-describedby="calc-langs-hint">Belarussisch</button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-lang="ru" aria-pressed="false" aria-describedby="calc-langs-hint">Russisch</button>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend class="text-[15px] font-bold mb-3">Bearbeitungszeit</legend>
+                            <div class="grid grid-cols-2 gap-3">
+                                <label class="urgency cursor-pointer">
+                                    <input type="radio" name="urgency" value="standard" class="sr-only" checked>
+                                    <span class="flex flex-col gap-1 rounded-xl border border-control p-4 h-full"><span class="font-bold text-[15px]">Standard</span><span class="text-sm text-ink-muted">1–3 Tage</span></span>
+                                </label>
+                                <label class="urgency cursor-pointer">
+                                    <input type="radio" name="urgency" value="urgent" class="sr-only">
+                                    <span class="flex flex-col gap-1 rounded-xl border border-control p-4 h-full"><span class="font-bold text-[15px]">Eilauftrag</span><span class="text-sm text-ink-muted">in 1 Tag · +50 %</span></span>
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-ink text-paper rounded-2xl p-6 sm:p-8 flex flex-col gap-5">
+                        <p class="text-[15px] font-semibold text-gold-soft">Kostenschätzung</p>
+                        <p class="flex items-baseline gap-3" aria-live="polite" aria-atomic="true">
+                            <span class="font-serif text-5xl sm:text-6xl font-semibold leading-none" id="calc-total">—</span>
+                            <span class="text-2xl text-gold-soft">BYN</span>
+                        </p>
+                        <dl class="flex flex-col border-t border-white/15 text-[15px]">
+                            <div class="flex justify-between gap-4 py-3 border-b border-white/15"><dt class="text-slate-300">Übersetzung · <span id="calc-lang-name"></span></dt><dd class="shrink-0 whitespace-nowrap" id="calc-base"></dd></div>
+                            <div class="flex justify-between gap-4 py-3 border-b border-white/15"><dt class="text-slate-300">Eilzuschlag</dt><dd class="shrink-0 whitespace-nowrap" id="calc-urgency"></dd></div>
+                            <div class="flex justify-between gap-4 py-3"><dt class="text-slate-300">Fertig</dt><dd class="font-bold" id="calc-ready"></dd></div>
+                        </dl>
+                        <button type="button" id="calc-apply-btn" class="mt-auto min-h-[52px] rounded-xl bg-gold-soft text-ink font-bold px-5 hover:bg-[#e4cda4] transition">Anfrage mit diesen Angaben senden</button>
+                        <p class="text-[13px] text-slate-300 leading-relaxed">Den genauen Preis nenne ich nach Ansicht des Fotos, innerhalb von 20 Minuten während der Arbeitszeit. Die Preise sind Beispielwerte und werden noch bestätigt.</p>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== КАК РАБОТАЮ ==================== -->
+        <section id="process" class="py-20 sm:py-24 bg-white border-y border-line scroll-mt-[72px]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-medium leading-tight mb-12 reveal">So läuft ein Auftrag ab</h2>
+                <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 reveal">
+                    <li class="flex flex-col gap-3 border-t border-line-strong pt-6">
+                        <span class="font-serif text-4xl leading-none text-gold-text" aria-hidden="true">1</span>
+                        <h3 class="text-lg font-bold">Sie schicken ein Foto</h3>
+                        <p class="text-[15px] text-ink-muted leading-relaxed">Per Telegram, WhatsApp oder über das Formular. Ein Scan ist nicht nötig — ein scharfes Handyfoto genügt.</p>
+                    </li>
+                    <li class="flex flex-col gap-3 border-t border-line-strong pt-6">
+                        <span class="font-serif text-4xl leading-none text-gold-text" aria-hidden="true">2</span>
+                        <h3 class="text-lg font-bold">Preis und Frist in 20 Minuten während der Arbeitszeit</h3>
+                        <p class="text-[15px] text-ink-muted leading-relaxed">Ich kläre, wo das Dokument eingereicht wird, und nenne den genauen Preis.</p>
+                    </li>
+                    <li class="flex flex-col gap-3 border-t border-line-strong pt-6">
+                        <span class="font-serif text-4xl leading-none text-gold-text" aria-hidden="true">3</span>
+                        <h3 class="text-lg font-bold">Übersetzung und Abgleich</h3>
+                        <p class="text-[15px] text-ink-muted leading-relaxed">Ich schicke einen Entwurf, Sie prüfen Namen und Daten.</p>
+                    </li>
+                    <li class="flex flex-col gap-3 border-t border-line-strong pt-6">
+                        <span class="font-serif text-4xl leading-none text-gold-text" aria-hidden="true">4</span>
+                        <h3 class="text-lg font-bold">Übergabe und notarielle Beglaubigung</h3>
+                        <p class="text-[15px] text-ink-muted leading-relaxed">Ich übergebe Ihnen die fertige Übersetzung zur notariellen Beglaubigung.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ==================== О СПЕЦИАЛИСТЕ ==================== -->
+        <section class="py-20 sm:py-24 bg-ink text-paper">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+                <div class="lg:col-span-5 flex flex-col gap-5 reveal">
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-medium leading-tight">Sie arbeiten direkt mit mir</h2>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed">Ohne Übersetzungsbüro und Vermittler. Kopien Ihrer Dokumente nutze ich nur für den Auftrag und lösche sie nach der Übergabe.</p>
+                </div>
+                <ul class="lg:col-span-7 flex flex-col content-center reveal">
+                    <li class="flex flex-col gap-1 border-t border-white/20 py-5">
+                        <h3 class="text-lg font-bold text-gold-soft">Kostenlose Korrekturen</h3>
+                        <p class="text-[15px] text-slate-300 leading-relaxed">Bittet die Behörde um eine andere Formulierung, korrigiere ich sie kostenlos.</p>
+                    </li>
+                    <li class="flex flex-col gap-1 border-t border-white/20 py-5">
+                        <h3 class="text-lg font-bold text-gold-soft">Namen wie im Reisepass</h3>
+                        <p class="text-[15px] text-slate-300 leading-relaxed">Die lateinische Schreibweise gleiche ich vor dem Druck mit Ihren Dokumenten ab.</p>
+                    </li>
+                    <li class="flex flex-col gap-1 border-t border-white/20 py-5">
+                        <h3 class="text-lg font-bold text-gold-soft">Erreichbar in jeder Phase</h3>
+                        <p class="text-[15px] text-slate-300 leading-relaxed">Per Telegram oder WhatsApp, vom Angebot bis zur Übergabe.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ==================== ВОПРОСЫ ==================== -->
+        <section id="faq" class="py-20 sm:py-24 bg-white border-y border-line scroll-mt-[72px]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-start">
+                <div class="lg:col-span-4 flex flex-col gap-4 reveal">
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-medium leading-tight">Fragen</h2>
+                    <p class="text-base text-ink-muted leading-relaxed max-w-sm">Keine Antwort gefunden? Schreiben Sie mir — ich antworte innerhalb von 20 Minuten während der Arbeitszeit.</p>
+                    <div class="flex flex-wrap gap-3 mt-1">
+                        <a href="https://t.me/Plotniza" target="_blank" rel="noopener noreferrer" class="min-h-[48px] px-5 rounded-xl border border-line-strong bg-white flex items-center justify-center gap-2 font-semibold hover:border-ink"><svg class="w-5 h-5 text-[#229ED9]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path d="M5.4 11.8l11.6-4.5c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1 .5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5.1c.2-.2 0-.3-.4-.1l-6.9 4.4-3-.9c-.6-.2-.6-.6.1-.9z" fill="#fff"/></svg>Telegram</a>
+                        <a href="https://wa.me/375293945752" target="_blank" rel="noopener noreferrer" class="min-h-[48px] px-5 rounded-xl border border-line-strong bg-white flex items-center justify-center gap-2 font-semibold hover:border-ink"><svg class="w-5 h-5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#25D366"/><path d="M18.2 11.7a6.2 6.2 0 0 1-9.2 5.4L5.8 18l.9-3.1a6.2 6.2 0 1 1 11.5-3.2z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.6 9.3c.2-.4.4-.4.6-.4h.4c.1 0 .3 0 .4.3l.6 1.4c0 .2 0 .3-.1.4l-.4.5c-.1.1-.1.2 0 .4.3.6 1.2 1.6 2.2 2 .2.1.3.1.4 0l.5-.6c.1-.2.3-.2.4-.1l1.3.6c.2.1.3.2.3.3 0 .3-.1 1-.7 1.3-.5.3-1.4.4-3-.4-1.5-.8-2.6-2.3-2.9-3-.4-.8-.3-1.6 0-2.1z" fill="#fff"/></svg>WhatsApp</a>
+                    </div>
+                </div>
+                <div class="lg:col-span-8 flex flex-col divide-y divide-line-strong border-y border-line-strong reveal">
+                    <div class="faq-item">
+                        <h3>
+                            <button type="button" class="faq-trigger w-full min-h-[72px] flex items-center justify-between gap-6 py-[18px] text-left font-serif text-xl sm:text-[22px] leading-snug font-semibold" aria-controls="faq-panel-1" id="faq-btn-1">
+                                <span>Brauche ich das Original?</span>
+                                <span class="faq-icon w-9 h-9 shrink-0 rounded-full border border-line-strong flex items-center justify-center text-gold-text" aria-hidden="true"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" viewBox="0 0 14 14"><path d="M2 7h10"/><path class="faq-icon-v" d="M7 2v10"/></svg></span>
+                            </button>
+                        </h3>
+                        <div class="faq-content" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+                            <div class="faq-inner"><p class="pb-6 text-base text-ink-muted leading-relaxed max-w-[36em]">Meist nicht: Die Übersetzung wird mit einer ausgedruckten Kopie verbunden. Verlangt die Behörde, dass die Übersetzung mit dem Original oder einer beglaubigten Kopie verbunden wird, sage ich es Ihnen vorher.</p></div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3>
+                            <button type="button" class="faq-trigger w-full min-h-[72px] flex items-center justify-between gap-6 py-[18px] text-left font-serif text-xl sm:text-[22px] leading-snug font-semibold" aria-controls="faq-panel-2" id="faq-btn-2">
+                                <span>Wie fotografiere ich das Dokument?</span>
+                                <span class="faq-icon w-9 h-9 shrink-0 rounded-full border border-line-strong flex items-center justify-center text-gold-text" aria-hidden="true"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" viewBox="0 0 14 14"><path d="M2 7h10"/><path class="faq-icon-v" d="M7 2v10"/></svg></span>
+                            </button>
+                        </h3>
+                        <div class="faq-content" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+                            <div class="faq-inner"><p class="pb-6 text-base text-ink-muted leading-relaxed max-w-[36em]">Gerade, bei gutem Licht, ohne Spiegelungen und abgeschnittene Ränder — Stempel und Kleingedrucktes müssen lesbar sein.</p></div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3>
+                            <button type="button" class="faq-trigger w-full min-h-[72px] flex items-center justify-between gap-6 py-[18px] text-left font-serif text-xl sm:text-[22px] leading-snug font-semibold" aria-controls="faq-panel-3" id="faq-btn-3">
+                                <span>Wie erhalte ich die fertige Übersetzung?</span>
+                                <span class="faq-icon w-9 h-9 shrink-0 rounded-full border border-line-strong flex items-center justify-center text-gold-text" aria-hidden="true"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" viewBox="0 0 14 14"><path d="M2 7h10"/><path class="faq-icon-v" d="M7 2v10"/></svg></span>
+                            </button>
+                        </h3>
+                        <div class="faq-content" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+                            <div class="faq-inner"><p class="pb-6 text-base text-ink-muted leading-relaxed max-w-[36em]">Persönlich in Kleyniki, oder wir vereinbaren eine andere Übergabe.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== КОНТАКТЫ ==================== -->
+        <section id="contacts" class="py-20 sm:py-24 border-t border-line scroll-mt-[72px]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-5 flex flex-col gap-8 reveal">
+                    <div>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-medium leading-tight">Senden Sie Ihr Dokument für ein Angebot</h2>
+                        <p class="text-base sm:text-lg text-ink-muted mt-4 leading-relaxed">Ich antworte innerhalb von 20 Minuten während der Arbeitszeit.</p>
+                    </div>
+                    <dl class="flex flex-col divide-y divide-line border-y border-line">
+                        <div class="py-4 flex flex-col gap-1"><dt class="text-sm text-ink-muted">Telefon</dt><dd><a href="tel:+375293945752" class="text-lg font-bold hover:text-gold-text">+375 29 394 57 52</a></dd></div>
+                        <div class="py-4 flex flex-col gap-1">
+                            <dt class="text-sm text-ink-muted">E-Mail</dt>
+                            <dd class="flex items-center justify-between gap-4"><a href="mailto:hborichevskaya@gmail.com" class="text-lg font-bold hover:text-gold-text break-all">hborichevskaya@gmail.com</a>
+                            <button id="copy-email-btn" type="button" aria-label="E-Mail kopieren" title="E-Mail kopieren" class="w-11 h-11 shrink-0 rounded-lg border border-line-strong flex items-center justify-center hover:border-ink"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></dd>
+                        </div>
+                        <div class="py-4 flex flex-col gap-1"><dt class="text-sm text-ink-muted">Adresse</dt><dd class="text-base font-semibold">ul. Vishnevaya 15/1, Kleyniki, Gebiet Brest, Belarus</dd></div>
+                        <div class="py-4 flex flex-col gap-1"><dt class="text-sm text-ink-muted">Arbeitszeiten</dt><dd class="text-base font-semibold">Mo–Fr 09:00–20:00 · Sa 10:00–17:00</dd></div>
+                    </dl>
+                    <div class="grid grid-cols-2 gap-3">
+                        <a href="https://t.me/Plotniza" target="_blank" rel="noopener noreferrer" class="min-h-[48px] rounded-xl border border-line-strong bg-white flex items-center justify-center gap-2 font-semibold hover:border-ink"><svg class="w-5 h-5 text-[#229ED9]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path d="M5.4 11.8l11.6-4.5c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1 .5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5.1c.2-.2 0-.3-.4-.1l-6.9 4.4-3-.9c-.6-.2-.6-.6.1-.9z" fill="#fff"/></svg>Telegram</a>
+                        <a href="https://wa.me/375293945752" target="_blank" rel="noopener noreferrer" class="min-h-[48px] rounded-xl border border-line-strong bg-white flex items-center justify-center gap-2 font-semibold hover:border-ink"><svg class="w-5 h-5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#25D366"/><path d="M18.2 11.7a6.2 6.2 0 0 1-9.2 5.4L5.8 18l.9-3.1a6.2 6.2 0 1 1 11.5-3.2z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.6 9.3c.2-.4.4-.4.6-.4h.4c.1 0 .3 0 .4.3l.6 1.4c0 .2 0 .3-.1.4l-.4.5c-.1.1-.1.2 0 .4.3.6 1.2 1.6 2.2 2 .2.1.3.1.4 0l.5-.6c.1-.2.3-.2.4-.1l1.3.6c.2.1.3.2.3.3 0 .3-.1 1-.7 1.3-.5.3-1.4.4-3-.4-1.5-.8-2.6-2.3-2.9-3-.4-.8-.3-1.6 0-2.1z" fill="#fff"/></svg>WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 reveal">
+                    <div class="bg-white border border-line rounded-2xl p-6 sm:p-10 shadow-editorial">
+                        <form id="contact-form" data-toggle class="flex flex-col gap-6" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div class="flex flex-col gap-2">
+                                    <label for="form-name" class="text-sm font-bold">Ihr Name <span class="text-gold-text" aria-hidden="true">*</span></label>
+                                    <input type="text" id="form-name" name="name" required autocomplete="name" placeholder="z. B. Max" class="w-full min-h-[48px] px-4 rounded-xl bg-paper border border-control placeholder:text-ink-muted focus:bg-white focus:border-ink">
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label for="form-contact" class="text-sm font-bold">Telefon oder Telegram <span class="text-gold-text" aria-hidden="true">*</span></label>
+                                    <input type="text" id="form-contact" name="contact" required autocomplete="tel" placeholder="+375 … oder @username" class="w-full min-h-[48px] px-4 rounded-xl bg-paper border border-control placeholder:text-ink-muted focus:bg-white focus:border-ink">
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label for="form-comment" class="text-sm font-bold">Kommentar</label>
+                                <textarea id="form-comment" name="comment" rows="4" placeholder="Dokumentart, Sprache, gewünschte Frist…" class="w-full px-4 py-3 rounded-xl bg-paper border border-control placeholder:text-ink-muted focus:bg-white focus:border-ink resize-y"></textarea>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <span class="text-sm font-bold" id="form-file-title">Scan oder Foto des Dokuments (optional)</span>
+                                <label for="form-file" id="dropzone" class="flex flex-col items-center justify-center gap-1.5 text-center rounded-xl border-2 border-dashed border-control bg-paper px-4 py-7 cursor-pointer hover:border-gold transition">
+                                    <svg class="w-7 h-7 text-gold-text" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4"/><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+                                    <span class="text-[15px] font-semibold">Klicken Sie, um eine Datei zu wählen, oder ziehen Sie sie hierher</span>
+                                    <span class="text-sm text-ink-muted">PDF, JPG, PNG, DOCX — bis 20 MB</span>
+                                    <input id="form-file" type="file" class="sr-only" aria-describedby="form-file-title" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+                                </label>
+                                <p id="file-error" data-toggle class="hidden text-sm font-semibold text-[#B91C1C]" role="alert">Bitte wählen Sie eine PDF-, JPG-, PNG-, DOC- oder DOCX-Datei bis 20 MB.</p>
+                                <div id="file-selected-bar" data-toggle class="hidden flex items-center justify-between gap-3 rounded-xl border border-line px-4 py-3 bg-white">
+                                    <span id="file-name-display" class="text-sm font-semibold truncate"></span>
+                                    <button type="button" id="file-remove-btn" class="text-sm font-semibold text-gold-text hover:underline">Entfernen</button>
+                                </div>
+                            </div>
+                            <p id="form-error" data-toggle class="hidden text-sm font-semibold text-[#B91C1C]" role="alert">Bitte geben Sie Ihren Namen und eine Kontaktmöglichkeit an.</p>
+                            <button type="submit" class="min-h-[52px] rounded-xl bg-ink text-paper font-semibold text-base hover:bg-ink/90 transition">Kostenloses Angebot anfordern</button>
+                            <p class="text-xs text-ink-muted text-center leading-relaxed">Mit dem Klick auf die Schaltfläche stimmen Sie der Verarbeitung Ihrer personenbezogenen Daten zu.</p>
+                        </form>
+                        <div id="form-success" data-toggle class="hidden flex flex-col items-center text-center gap-5 py-10" role="status">
+                            <span class="w-16 h-16 rounded-full bg-[#DCFCE7] text-[#166534] flex items-center justify-center" aria-hidden="true"><svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+                            <h3 class="font-serif text-3xl font-semibold">Anfrage gesendet</h3>
+                            <p class="text-ink-muted max-w-md leading-relaxed">Vielen Dank! Ich melde mich während der Arbeitszeit innerhalb von 20 Minuten mit dem genauen Preis und der Frist.</p>
+                            <button type="button" id="form-reset-btn" class="min-h-[44px] px-5 rounded-xl border border-line-strong font-semibold hover:border-ink">Weiteres Dokument senden</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== ПОДВАЛ ==================== -->
+    <footer class="border-t border-line py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-5 text-center text-sm text-ink-muted">
+            <p><span class="font-serif text-base font-semibold text-ink">Elena Nikolaevna Borichevskaya</span> · Notariell beglaubigte Übersetzungen</p>
+            <nav aria-label="Fußzeilenmenü" class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[15px] text-ink">
+                <a href="#services" class="hover:text-gold-text">Dokumente</a>
+                <a href="#calculator" class="hover:text-gold-text">Preise</a>
+                <a href="#process" class="hover:text-gold-text">Ablauf</a>
+                <a href="#faq" class="hover:text-gold-text">Fragen</a>
+                <a href="#contacts" class="hover:text-gold-text">Kontakt</a>
+            </nav>
+            <p>© 2026 Elena Nikolaevna Borichevskaya. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <!-- Липкая панель связи (мобильные) -->
+    <div class="mobile-bar no-print lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-line shadow-[0_-8px_24px_-12px_rgba(15,23,42,0.2)] px-4 pt-3 pb-[max(12px,env(safe-area-inset-bottom))] flex flex-col gap-2">
+        <a href="#contacts" class="min-h-[48px] rounded-xl bg-ink text-paper font-semibold flex items-center justify-center gap-2">Foto des Dokuments senden</a>
+        <div class="grid grid-cols-3 gap-2 text-sm font-semibold">
+            <a href="tel:+375293945752" class="min-h-[44px] rounded-lg border border-line-strong flex items-center justify-center">Anrufen</a>
+            <a href="https://t.me/Plotniza" target="_blank" rel="noopener noreferrer" class="min-h-[44px] rounded-lg border border-line-strong flex items-center justify-center">Telegram</a>
+            <a href="https://wa.me/375293945752" target="_blank" rel="noopener noreferrer" class="min-h-[44px] rounded-lg border border-line-strong flex items-center justify-center">WhatsApp</a>
+        </div>
+    </div>
+
+    <div id="toast" role="status" class="no-print fixed bottom-40 lg:bottom-8 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-ink text-paper text-sm font-semibold shadow-lg opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+    <script id="site-data" type="application/json">{"site":{"phoneDisplay":"+375 29 394 57 52","phoneHref":"tel:+375293945752","email":"hborichevskaya@gmail.com","telegramUrl":"https://t.me/Plotniza","whatsappUrl":"https://wa.me/375293945752","siteUrl":"https://example.com","currency":"BYN","pricesArePlaceholder":true,"roundTo":1,"urgentMultiplier":1.5,"docs":[{"id":"passport","price":40},{"id":"civil","price":45},{"id":"cert","price":40},{"id":"poa","price":70},{"id":"diploma","price":90}],"langs":[{"id":"en","mult":1},{"id":"de","mult":1.1},{"id":"be","mult":1},{"id":"ru","mult":1}]},"calc":{"title":"Was Ihre Übersetzung kostet","lead":"Wählen Sie Dokument und Optionen — der Preis wird sofort berechnet. Den genauen Betrag nenne ich nach Ansicht des Fotos.","docLabel":"Dokument","langLabel":"Zielsprache","urgencyLabel":"Bearbeitungszeit","standard":"Standard","standardHint":"1–3 Tage","urgent":"Eilauftrag","urgentHint":"in 1 Tag","pricePrefix":"ab","summaryTitle":"Kostenschätzung","rowTranslation":"Übersetzung","rowUrgency":"Eilzuschlag","rowReady":"Fertig","no":"nein","readyStandard":"in 1–3 Tagen","readyUrgent":"in 1 Tag","apply":"Anfrage mit diesen Angaben senden","placeholderNote":"Die Preise sind Beispielwerte und werden noch bestätigt.","docs":{"passport":"Reisepass","civil":"Personenstandsurkunde","cert":"Bescheinigung","poa":"Vollmacht / Vertrag","diploma":"Diplom mit Anlage"},"formDoc":"Dokument","formLang":"Übersetzung","formUrgency":"Bearbeitungszeit","formTotal":"Voraussichtlicher Preis","dir":{"en":"Belarussisch oder Russisch → Englisch","de":"Belarussisch oder Russisch → Deutsch","be":"Russisch → Belarussisch","ru":"Belarussisch → Russisch"},"langHint":"Ins Englische und Deutsche — aus dem Belarussischen oder Russischen; ins Belarussische — aus dem Russischen; ins Russische — aus dem Belarussischen.","note":"Den genauen Preis nenne ich nach Ansicht des Fotos, innerhalb von 20 Minuten während der Arbeitszeit.","langs":{"en":"Englisch","de":"Deutsch","be":"Belarussisch","ru":"Russisch"}},"contacts":{"title":"Senden Sie Ihr Dokument für ein Angebot","lead":"Ich antworte innerhalb von 20 Minuten während der Arbeitszeit.","phone":"Telefon","email":"E-Mail","copyEmail":"E-Mail kopieren","copied":"E-Mail kopiert","addressLabel":"Adresse","address":"ul. Vishnevaya 15/1, Kleyniki, Gebiet Brest, Belarus","hoursLabel":"Arbeitszeiten","hours":"Mo–Fr 09:00–20:00 · Sa 10:00–17:00","formName":"Ihr Name","formNamePh":"z. B. Max","formContact":"Telefon oder Telegram","formContactPh":"+375 … oder @username","formComment":"Kommentar","formCommentPh":"Dokumentart, Sprache, gewünschte Frist…","formFile":"Scan oder Foto des Dokuments (optional)","formFileCta":"Klicken Sie, um eine Datei zu wählen, oder ziehen Sie sie hierher","formFileHint":"PDF, JPG, PNG, DOCX — bis 20 MB","formFileRemove":"Entfernen","formError":"Bitte geben Sie Ihren Namen und eine Kontaktmöglichkeit an.","formSubmit":"Kostenloses Angebot anfordern","formConsent":"Mit dem Klick auf die Schaltfläche stimmen Sie der Verarbeitung Ihrer personenbezogenen Daten zu.","successTitle":"Anfrage gesendet","successText":"Vielen Dank! Ich melde mich während der Arbeitszeit innerhalb von 20 Minuten mit dem genauen Preis und der Frist.","successAgain":"Weiteres Dokument senden","formFileError":"Bitte wählen Sie eine PDF-, JPG-, PNG-, DOC- oder DOCX-Datei bis 20 MB."},"locale":"de-DE"}</script>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // ---------- Появление секций (первым: даже при ошибке ниже контент не останется скрытым) ----------
+        const reveals = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => entries.forEach((en) => {
+                if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
+            }), { threshold: 0.1 });
+            reveals.forEach((el) => io.observe(el));
+        } else {
+            reveals.forEach((el) => el.classList.add('visible'));
+        }
+
+        const DATA = JSON.parse(document.getElementById('site-data').textContent);
+        const { site, calc, contacts, locale } = DATA;
+        const fmt = (n) => n.toLocaleString(locale);
+        const money = (n) => `${fmt(n)}\u00a0${site.currency}`; // неразрывный пробел: «40 BYN» не разрывается
+        const roundTo = (n) => Math.round(n / site.roundTo) * site.roundTo;
+
+        // ---------- Мобильное меню ----------
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const setMenu = (open) => {
+            menu.classList.toggle('hidden', !open);
+            menuBtn.setAttribute('aria-expanded', String(open));
+            document.getElementById('menu-icon-open').classList.toggle('hidden', open);
+            document.getElementById('menu-icon-close').classList.toggle('hidden', !open);
+        };
+        menuBtn.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+        document.querySelectorAll('.mobile-nav-link').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+
+        // ---------- Калькулятор ----------
+        const state = { doc: site.docs[0].id, lang: site.langs[0].id };
+        const docBtns = document.querySelectorAll('#calc-docs [data-doc]');
+        const langBtns = document.querySelectorAll('#calc-langs [data-lang]');
+        const isUrgent = () => document.querySelector('input[name="urgency"]:checked').value === 'urgent';
+
+        function calculate() {
+            const doc = site.docs.find((d) => d.id === state.doc);
+            const lang = site.langs.find((l) => l.id === state.lang);
+            const base = roundTo(doc.price * lang.mult);
+            const translation = isUrgent() ? roundTo(base * site.urgentMultiplier) : base;
+            // переводчик делает только перевод; заверение у нотариуса в цену не входит
+            return { doc, lang, base, translation, total: translation, urgent: isUrgent() };
+        }
+        const readyText = (r) => (r.urgent ? calc.readyUrgent : calc.readyStandard);
+        function renderCalc() {
+            docBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.doc === state.doc)));
+            langBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === state.lang)));
+            const r = calculate();
+            document.getElementById('calc-total').textContent = fmt(r.total);
+            document.getElementById('calc-lang-name').textContent = calc.dir[r.lang.id];
+            document.getElementById('calc-base').textContent = money(r.base);
+            document.getElementById('calc-urgency').textContent = r.urgent ? `+${money(r.translation - r.base)}` : calc.no;
+            document.getElementById('calc-ready').textContent = readyText(r);
+            return r;
+        }
+        docBtns.forEach((b) => b.addEventListener('click', () => { state.doc = b.dataset.doc; renderCalc(); }));
+        langBtns.forEach((b) => b.addEventListener('click', () => { state.lang = b.dataset.lang; renderCalc(); }));
+        document.querySelectorAll('input[name="urgency"]').forEach((r) => r.addEventListener('change', renderCalc));
+        renderCalc();
+
+        let lastCalcBlock = '';
+        document.getElementById('calc-apply-btn').addEventListener('click', () => {
+            const r = renderCalc();
+            if (!success.classList.contains('hidden')) { form.reset(); updateFile(null); lastCalcBlock = ''; }
+            const commentEl = document.getElementById('form-comment');
+            const block = [
+                `${calc.formDoc}: ${calc.docs[r.doc.id]}`,
+                `${calc.formLang}: ${calc.dir[r.lang.id]}`,
+                `${calc.formUrgency}: ${(r.urgent ? calc.urgent : calc.standard) + ' (' + readyText(r) + ')'}`,
+                `${calc.formTotal}: ${calc.pricePrefix} ${money(r.total)}`,
+            ].join('\n');
+            // прежний блок калькулятора заменяем, текст клиента сохраняем
+            let own = commentEl.value;
+            if (lastCalcBlock && own.includes(lastCalcBlock)) own = own.replace(lastCalcBlock, '');
+            own = own.trim();
+            commentEl.value = (own ? own + '\n\n' : '') + block;
+            lastCalcBlock = block;
+            showForm();
+            document.getElementById('contacts').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+            setTimeout(() => document.getElementById('form-name').focus({ preventScroll: true }), 600);
+        });
+
+        // ---------- Вопросы ----------
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach((item) => {
+            const trigger = item.querySelector('.faq-trigger');
+            trigger.setAttribute('aria-expanded', 'false');
+            trigger.addEventListener('click', () => {
+                const wasOpen = item.classList.contains('active');
+                faqItems.forEach((i) => { i.classList.remove('active'); i.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false'); });
+                if (!wasOpen) { item.classList.add('active'); trigger.setAttribute('aria-expanded', 'true'); }
+            });
+        });
+        // первый вопрос открыт сразу, как в макете
+        if (faqItems[0]) faqItems[0].querySelector('.faq-trigger').click();
+
+        // ---------- Файл ----------
+        const fileInput = document.getElementById('form-file');
+        const fileBar = document.getElementById('file-selected-bar');
+        const dropzone = document.getElementById('dropzone');
+        const ALLOWED = /\.(pdf|jpe?g|png|docx?)$/i;
+        const MAX_BYTES = 20 * 1024 * 1024;
+        const fileError = document.getElementById('file-error');
+        function updateFile(file) {
+            fileError.classList.add('hidden');
+            if (file && (!ALLOWED.test(file.name) || file.size > MAX_BYTES)) {
+                fileError.classList.remove('hidden');
+                file = null;
+            }
+            if (file) {
+                document.getElementById('file-name-display').textContent = file.name;
+                fileBar.classList.remove('hidden');
+            } else {
+                fileInput.value = '';
+                fileBar.classList.add('hidden');
+            }
+        }
+        fileInput.addEventListener('change', (e) => updateFile(e.target.files[0] || null));
+        document.getElementById('file-remove-btn').addEventListener('click', () => updateFile(null));
+        ['dragenter', 'dragover'].forEach((ev) => dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.add('border-gold'); }));
+        ['dragleave', 'drop'].forEach((ev) => dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.remove('border-gold'); }));
+        dropzone.addEventListener('drop', (e) => {
+            if (e.dataTransfer.files.length) {
+                const one = new DataTransfer(); one.items.add(e.dataTransfer.files[0]);
+                fileInput.files = one.files; updateFile(one.files[0]);
+            }
+        });
+
+        // ---------- Форма ----------
+        // Отправка пока не подключена к серверу: показываем подтверждение, как в исходной версии.
+        const form = document.getElementById('contact-form');
+        const formError = document.getElementById('form-error');
+        const success = document.getElementById('form-success');
+        function showForm() { success.classList.add('hidden'); form.classList.remove('hidden'); }
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('form-name');
+            const contact = document.getElementById('form-contact');
+            const missing = [name, contact].filter((el) => !el.value.trim());
+            [name, contact].forEach((el) => el.setAttribute('aria-invalid', String(missing.includes(el))));
+            if (missing.length) { formError.classList.remove('hidden'); missing[0].focus(); return; }
+            formError.classList.add('hidden');
+            form.classList.add('hidden');
+            success.classList.remove('hidden');
+        });
+        document.getElementById('form-reset-btn').addEventListener('click', () => { form.reset(); updateFile(null); showForm(); });
+
+        form.addEventListener('focusin', () => document.body.classList.add('typing'));
+        form.addEventListener('focusout', () => document.body.classList.remove('typing'));
+
+        // ---------- Копирование email ----------
+        const toast = document.getElementById('toast');
+        let toastTimer;
+        document.getElementById('copy-email-btn').addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(site.email);
+                toast.textContent = contacts.copied;
+                toast.classList.remove('opacity-0');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => toast.classList.add('opacity-0'), 2200);
+            } catch (err) {
+                window.location.href = 'mailto:' + site.email;
+            }
+        });
+
+    });
+    </script>
+</body>
+</html>

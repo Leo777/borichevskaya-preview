@@ -77,6 +77,9 @@
         .faq-item.active .faq-icon-v { display: none; } /* открыт — «минус», закрыт — «плюс» */
         .chip[aria-pressed="true"] { background: #0F172A; border-color: #0F172A; color: #FAF9F6; }
         .chip[aria-pressed="true"] .chip-price { color: #D9BE8E; }
+        #calc-pages-minus[aria-disabled="true"], #calc-pages-plus[aria-disabled="true"] { opacity: .35; cursor: default; }
+        #calc-pages::-webkit-inner-spin-button, #calc-pages::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+        #calc-pages { -moz-appearance: textfield; appearance: textfield; }
         .urgency input:checked + span { border-color: #0F172A; box-shadow: inset 0 0 0 1px #0F172A; background: #FAF9F6; }
         .urgency input:focus-visible + span { outline: 2px solid #7F6136; outline-offset: 2px; }
         html:not(.js) #mobile-menu-btn { display: none !important; }
@@ -174,8 +177,8 @@
 
                     <dl class="grid grid-cols-3 border-t border-line pt-6 mt-1 max-w-[640px]">
                         <div class="flex flex-col-reverse justify-end gap-1 pr-3 sm:pr-5">
-                            <dt class="text-[13px] sm:text-sm text-ink-muted">Übersetzung eines Passes</dt>
-                            <dd class="font-serif text-lg sm:text-2xl xl:text-[1.75rem] font-semibold leading-tight whitespace-nowrap">ab 40 BYN</dd>
+                            <dt class="text-[13px] sm:text-sm text-ink-muted">pro Übersetzungsseite</dt>
+                            <dd class="font-serif text-lg sm:text-2xl xl:text-[1.75rem] font-semibold leading-tight whitespace-nowrap">ab 25 BYN</dd>
                         </div>
                         <div class="flex flex-col-reverse justify-end gap-1 px-3 sm:px-5 border-l border-line">
                             <dt class="text-[13px] sm:text-sm text-ink-muted">Standard; Eilauftrag — 1 Tag, +50 %</dt>
@@ -263,11 +266,21 @@
                         <fieldset>
                             <legend class="text-[15px] font-bold mb-3">Dokument</legend>
                             <div class="flex flex-wrap gap-2" id="calc-docs">
-                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="passport" aria-pressed="false">Reisepass <span class="chip-price font-medium text-ink-muted">ab 40 BYN</span></button>
-                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="civil" aria-pressed="false">Personenstandsurkunde <span class="chip-price font-medium text-ink-muted">ab 45 BYN</span></button>
-                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="cert" aria-pressed="false">Bescheinigung <span class="chip-price font-medium text-ink-muted">ab 40 BYN</span></button>
-                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="poa" aria-pressed="false">Vollmacht / Vertrag <span class="chip-price font-medium text-ink-muted">ab 70 BYN</span></button>
-                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="diploma" aria-pressed="false">Diplom mit Anlage <span class="chip-price font-medium text-ink-muted">ab 90 BYN</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="passport" aria-pressed="false">Reisepass <span class="chip-price font-medium text-ink-muted">25 BYN/Seite</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="civil" aria-pressed="false">Personenstandsurkunde <span class="chip-price font-medium text-ink-muted">25 BYN/Seite</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="cert" aria-pressed="false">Führungszeugnis <span class="chip-price font-medium text-ink-muted">25 BYN/Seite</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="diploma" aria-pressed="false">Diplom <span class="chip-price font-medium text-ink-muted">25 BYN/Seite</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="supplement" aria-pressed="false">Anlage zum Diplom <span class="chip-price font-medium text-ink-muted">35 BYN/Seite</span></button>
+                                <button type="button" class="chip min-h-[44px] px-4 py-2 rounded-full border border-control bg-white text-[15px] font-semibold hover:border-ink transition" data-doc="contract" aria-pressed="false">Vertrag <span class="chip-price font-medium text-ink-muted">35 BYN/Seite</span></button>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend class="text-[15px] font-bold mb-2" id="calc-pages-label">Wie viele Seiten</legend>
+                            <p class="text-sm text-ink-muted mb-3" id="calc-pages-hint">Eine Übersetzungsseite umfasst 1.800 Zeichen inklusive Leer- und Satzzeichen.</p>
+                            <div class="inline-flex items-center rounded-full border border-control bg-white">
+                                <button type="button" id="calc-pages-minus" aria-label="Weniger Seiten" class="w-11 h-11 rounded-full flex items-center justify-center text-xl font-semibold hover:bg-paper transition">−</button>
+                                <input type="number" id="calc-pages" value="1" min="1" max="99" step="1" inputmode="numeric" aria-labelledby="calc-pages-label" aria-describedby="calc-pages-hint" class="w-14 h-11 text-center text-[17px] font-semibold bg-transparent border-0 rounded">
+                                <button type="button" id="calc-pages-plus" aria-label="Mehr Seiten" class="w-11 h-11 rounded-full flex items-center justify-center text-xl font-semibold hover:bg-paper transition">+</button>
                             </div>
                         </fieldset>
                         <fieldset>
@@ -300,14 +313,16 @@
                         <p class="flex items-baseline gap-3" aria-live="polite" aria-atomic="true">
                             <span class="font-serif text-5xl sm:text-6xl font-semibold leading-none" id="calc-total">—</span>
                             <span class="text-2xl text-gold-soft">BYN</span>
+                            <span class="sr-only" id="calc-pages-live"></span>
                         </p>
                         <dl class="flex flex-col border-t border-white/15 text-[15px]">
+                            <div class="flex justify-between gap-4 py-3 border-b border-white/15"><dt class="text-slate-300">Seiten</dt><dd class="shrink-0 whitespace-nowrap" id="calc-pages-row"></dd></div>
                             <div class="flex justify-between gap-4 py-3 border-b border-white/15"><dt class="text-slate-300">Übersetzung · <span id="calc-lang-name"></span></dt><dd class="shrink-0 whitespace-nowrap" id="calc-base"></dd></div>
                             <div class="flex justify-between gap-4 py-3 border-b border-white/15"><dt class="text-slate-300">Eilzuschlag</dt><dd class="shrink-0 whitespace-nowrap" id="calc-urgency"></dd></div>
                             <div class="flex justify-between gap-4 py-3"><dt class="text-slate-300">Fertig</dt><dd class="font-bold" id="calc-ready"></dd></div>
                         </dl>
                         <button type="button" id="calc-apply-btn" class="mt-auto min-h-[52px] rounded-xl bg-gold-soft text-ink font-bold px-5 hover:bg-[#e4cda4] transition">Anfrage mit diesen Angaben senden</button>
-                        <p class="text-[13px] text-slate-300 leading-relaxed">Den genauen Preis nenne ich nach Ansicht des Fotos, innerhalb von 20 Minuten während der Arbeitszeit. Die Preise sind Beispielwerte und werden noch bestätigt.</p>
+                        <p class="text-[13px] text-slate-300 leading-relaxed">Die Preise sind Richtwerte: Der genaue Preis hängt von Umfang und Schwierigkeit des Dokuments, der Anzahl der Stempel und Siegel, der Qualität der Vorlage und zusätzlichen Leistungen ab. Ich nenne ihn nach Ansicht des Fotos — innerhalb von 20 Minuten während der Arbeitszeit.</p>
 
                     </div>
                 </div>
@@ -517,7 +532,7 @@
 
     <div id="toast" role="status" class="no-print fixed bottom-40 lg:bottom-8 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-ink text-paper text-sm font-semibold shadow-lg opacity-0 pointer-events-none transition-opacity duration-300"></div>
 
-    <script id="site-data" type="application/json">{"site":{"phoneDisplay":"+375 29 394 57 52","phoneHref":"tel:+375293945752","email":"hborichevskaya@gmail.com","telegramUrl":"https://t.me/Plotniza","whatsappUrl":"https://wa.me/375293945752","viberUrl":"viber://chat?number=%2B375293945752","siteUrl":"https://example.com","currency":"BYN","pricesArePlaceholder":true,"roundTo":1,"urgentMultiplier":1.5,"docs":[{"id":"passport","price":40},{"id":"civil","price":45},{"id":"cert","price":40},{"id":"poa","price":70},{"id":"diploma","price":90}],"langs":[{"id":"en","mult":1},{"id":"de","mult":1.1},{"id":"be","mult":1},{"id":"ru","mult":1}]},"calc":{"title":"Was Ihre Übersetzung kostet","lead":"Wählen Sie Dokument und Optionen — der Preis wird sofort berechnet. Den genauen Betrag nenne ich nach Ansicht des Fotos.","docLabel":"Dokument","langLabel":"Zielsprache","urgencyLabel":"Bearbeitungszeit","standard":"Standard","standardHint":"1–3 Tage","urgent":"Eilauftrag","urgentHint":"in 1 Tag","pricePrefix":"ab","summaryTitle":"Kostenschätzung","rowTranslation":"Übersetzung","rowUrgency":"Eilzuschlag","rowReady":"Fertig","no":"nein","readyStandard":"in 1–3 Tagen","readyUrgent":"in 1 Tag","apply":"Anfrage mit diesen Angaben senden","placeholderNote":"Die Preise sind Beispielwerte und werden noch bestätigt.","docs":{"passport":"Reisepass","civil":"Personenstandsurkunde","cert":"Bescheinigung","poa":"Vollmacht / Vertrag","diploma":"Diplom mit Anlage"},"formDoc":"Dokument","formLang":"Übersetzung","formUrgency":"Bearbeitungszeit","formTotal":"Voraussichtlicher Preis","dir":{"en":"Belarussisch oder Russisch → Englisch","de":"Belarussisch oder Russisch → Deutsch","be":"Russisch → Belarussisch","ru":"Belarussisch → Russisch"},"langHint":"Ins Englische und Deutsche — aus dem Belarussischen oder Russischen; ins Belarussische — aus dem Russischen; ins Russische — aus dem Belarussischen.","note":"Den genauen Preis nenne ich nach Ansicht des Fotos, innerhalb von 20 Minuten während der Arbeitszeit.","langs":{"en":"Englisch","de":"Deutsch","be":"Belarussisch","ru":"Russisch"}},"contacts":{"title":"Senden Sie Ihr Dokument für ein Angebot","lead":"Ich antworte innerhalb von 20 Minuten während der Arbeitszeit.","phone":"Telefon","email":"E-Mail","copyEmail":"E-Mail kopieren","copied":"E-Mail kopiert","addressLabel":"Adresse","address":"ul. Vishnevaya 15/1, Kleyniki, Gebiet Brest, Belarus","hoursLabel":"Arbeitszeiten","hours":"Mo–Fr 09:00–20:00 · Sa 10:00–17:00","formName":"Ihr Name","formNamePh":"z. B. Max","formContact":"Telefon oder Telegram","formContactPh":"+375 … oder @username","formComment":"Kommentar","formCommentPh":"Dokumentart, Sprache, gewünschte Frist…","formFile":"Scan oder Foto des Dokuments (optional)","formFileCta":"Klicken Sie, um eine Datei zu wählen, oder ziehen Sie sie hierher","formFileHint":"PDF, JPG, PNG, DOCX — bis 20 MB","formFileRemove":"Entfernen","formError":"Bitte geben Sie Ihren Namen und eine Kontaktmöglichkeit an.","formSubmit":"Kostenloses Angebot anfordern","formConsent":"Mit dem Klick auf die Schaltfläche stimmen Sie der Verarbeitung Ihrer personenbezogenen Daten zu.","successTitle":"Anfrage gesendet","successText":"Vielen Dank! Ich melde mich während der Arbeitszeit innerhalb von 20 Minuten mit dem genauen Preis und der Frist.","successAgain":"Weiteres Dokument senden","formFileError":"Bitte wählen Sie eine PDF-, JPG-, PNG-, DOC- oder DOCX-Datei bis 20 MB."},"locale":"de-DE"}</script>
+    <script id="site-data" type="application/json">{"site":{"phoneDisplay":"+375 29 394 57 52","phoneHref":"tel:+375293945752","email":"hborichevskaya@gmail.com","telegramUrl":"https://t.me/Plotniza","whatsappUrl":"https://wa.me/375293945752","viberUrl":"viber://chat?number=%2B375293945752","siteUrl":"https://example.com","currency":"BYN","pricesArePlaceholder":false,"roundTo":1,"urgentMultiplier":1.5,"docs":[{"id":"passport","price":25},{"id":"civil","price":25},{"id":"cert","price":25},{"id":"diploma","price":25},{"id":"supplement","price":35},{"id":"contract","price":35}],"langs":[{"id":"en","mult":1},{"id":"de","mult":1},{"id":"be","mult":1},{"id":"ru","mult":1}],"maxPages":99},"calc":{"title":"Was Ihre Übersetzung kostet","lead":"Wählen Sie Dokument und Optionen — der Preis wird sofort berechnet. Den genauen Betrag nenne ich nach Ansicht des Fotos.","docLabel":"Dokument","langLabel":"Zielsprache","urgencyLabel":"Bearbeitungszeit","standard":"Standard","standardHint":"1–3 Tage","urgent":"Eilauftrag","urgentHint":"in 1 Tag","pricePrefix":"ab","summaryTitle":"Kostenschätzung","rowTranslation":"Übersetzung","rowUrgency":"Eilzuschlag","rowReady":"Fertig","no":"nein","readyStandard":"in 1–3 Tagen","readyUrgent":"in 1 Tag","apply":"Anfrage mit diesen Angaben senden","placeholderNote":"Die Preise sind Beispielwerte und werden noch bestätigt.","docs":{"passport":"Reisepass","civil":"Personenstandsurkunde","cert":"Führungszeugnis","diploma":"Diplom","supplement":"Anlage zum Diplom","contract":"Vertrag"},"formDoc":"Dokument","formLang":"Übersetzung","formUrgency":"Bearbeitungszeit","formTotal":"Voraussichtlicher Preis","dir":{"en":"Belarussisch oder Russisch → Englisch","de":"Belarussisch oder Russisch → Deutsch","be":"Russisch → Belarussisch","ru":"Belarussisch → Russisch"},"langHint":"Ins Englische und Deutsche — aus dem Belarussischen oder Russischen; ins Belarussische — aus dem Russischen; ins Russische — aus dem Belarussischen.","note":"Die Preise sind Richtwerte: Der genaue Preis hängt von Umfang und Schwierigkeit des Dokuments, der Anzahl der Stempel und Siegel, der Qualität der Vorlage und zusätzlichen Leistungen ab. Ich nenne ihn nach Ansicht des Fotos — innerhalb von 20 Minuten während der Arbeitszeit.","langs":{"en":"Englisch","de":"Deutsch","be":"Belarussisch","ru":"Russisch"},"pagesLabel":"Wie viele Seiten","pagesHint":"Eine Übersetzungsseite umfasst 1.800 Zeichen inklusive Leer- und Satzzeichen.","pagesLess":"Weniger Seiten","pagesMore":"Mehr Seiten","perPage":"Seite","rowPages":"Seiten","formPages":"Seiten"},"contacts":{"title":"Senden Sie Ihr Dokument für ein Angebot","lead":"Ich antworte innerhalb von 20 Minuten während der Arbeitszeit.","phone":"Telefon","email":"E-Mail","copyEmail":"E-Mail kopieren","copied":"E-Mail kopiert","addressLabel":"Adresse","address":"ul. Vishnevaya 15/1, Kleyniki, Gebiet Brest, Belarus","hoursLabel":"Arbeitszeiten","hours":"Mo–Fr 09:00–20:00 · Sa 10:00–17:00","formName":"Ihr Name","formNamePh":"z. B. Max","formContact":"Telefon oder Telegram","formContactPh":"+375 … oder @username","formComment":"Kommentar","formCommentPh":"Dokumentart, Sprache, gewünschte Frist…","formFile":"Scan oder Foto des Dokuments (optional)","formFileCta":"Klicken Sie, um eine Datei zu wählen, oder ziehen Sie sie hierher","formFileHint":"PDF, JPG, PNG, DOCX — bis 20 MB","formFileRemove":"Entfernen","formError":"Bitte geben Sie Ihren Namen und eine Kontaktmöglichkeit an.","formSubmit":"Kostenloses Angebot anfordern","formConsent":"Mit dem Klick auf die Schaltfläche stimmen Sie der Verarbeitung Ihrer personenbezogenen Daten zu.","successTitle":"Anfrage gesendet","successText":"Vielen Dank! Ich melde mich während der Arbeitszeit innerhalb von 20 Minuten mit dem genauen Preis und der Frist.","successAgain":"Weiteres Dokument senden","formFileError":"Bitte wählen Sie eine PDF-, JPG-, PNG-, DOC- oder DOCX-Datei bis 20 MB."},"locale":"de-DE"}</script>
     <script>
     document.addEventListener('DOMContentLoaded', () => {
         // ---------- Появление секций (первым: даже при ошибке ниже контент не останется скрытым) ----------
@@ -534,7 +549,7 @@
         const DATA = JSON.parse(document.getElementById('site-data').textContent);
         const { site, calc, contacts, locale } = DATA;
         const fmt = (n) => n.toLocaleString(locale);
-        const money = (n) => `${fmt(n)}\u00a0${site.currency}`; // неразрывный пробел: «40 BYN» не разрывается
+        const money = (n) => `${fmt(n)}\u00a0${site.currency}`; // неразрывный пробел: «25 BYN» не разрывается
         const roundTo = (n) => Math.round(n / site.roundTo) * site.roundTo;
 
         // ---------- Мобильное меню ----------
@@ -550,7 +565,10 @@
         document.querySelectorAll('.mobile-nav-link').forEach((a) => a.addEventListener('click', () => setMenu(false)));
 
         // ---------- Калькулятор ----------
-        const state = { doc: site.docs[0].id, lang: site.langs[0].id };
+        const state = { doc: site.docs[0].id, lang: site.langs[0].id, pages: 1 };
+        const pagesInput = document.getElementById('calc-pages');
+        // целое число страниц от 1 до maxPages; пустое или нечисловое — 1
+        const clampPages = (v) => { const n = Math.round(Number(v)); return Number.isFinite(n) && n >= 1 ? Math.min(n, site.maxPages) : 1; };
         const docBtns = document.querySelectorAll('#calc-docs [data-doc]');
         const langBtns = document.querySelectorAll('#calc-langs [data-lang]');
         const isUrgent = () => document.querySelector('input[name="urgency"]:checked').value === 'urgent';
@@ -558,10 +576,12 @@
         function calculate() {
             const doc = site.docs.find((d) => d.id === state.doc);
             const lang = site.langs.find((l) => l.id === state.lang);
-            const base = roundTo(doc.price * lang.mult);
+            // цена документа — за переводческую страницу; итог = ставка × страницы, чтобы строка «3 × 25» сходилась с суммой
+            const rate = roundTo(doc.price * lang.mult);
+            const base = rate * state.pages;
             const translation = isUrgent() ? roundTo(base * site.urgentMultiplier) : base;
             // в итоге — только перевод; заверение у нотариуса (по желанию) в расчёт не входит
-            return { doc, lang, base, translation, total: translation, urgent: isUrgent() };
+            return { doc, lang, pages: state.pages, rate, base, translation, total: translation, urgent: isUrgent() };
         }
         const readyText = (r) => (r.urgent ? calc.readyUrgent : calc.readyStandard);
         function renderCalc() {
@@ -571,6 +591,12 @@
             document.getElementById('calc-total').textContent = fmt(r.total);
             document.getElementById('calc-lang-name').textContent = calc.dir[r.lang.id];
             document.getElementById('calc-base').textContent = money(r.base);
+            document.getElementById('calc-pages-row').textContent = `${r.pages} × ${money(r.rate)}`;
+            // экранный диктор вместе с суммой слышит и число страниц
+            document.getElementById('calc-pages-live').textContent = `, ${calc.rowPages}: ${r.pages}`;
+            // aria-disabled, а не disabled: кнопка в фокусе не теряет его на границе 1 или 99
+            document.getElementById('calc-pages-minus').setAttribute('aria-disabled', String(r.pages <= 1));
+            document.getElementById('calc-pages-plus').setAttribute('aria-disabled', String(r.pages >= site.maxPages));
             document.getElementById('calc-urgency').textContent = r.urgent ? `+${money(r.translation - r.base)}` : calc.no;
             document.getElementById('calc-ready').textContent = readyText(r);
             return r;
@@ -578,6 +604,12 @@
         docBtns.forEach((b) => b.addEventListener('click', () => { state.doc = b.dataset.doc; renderCalc(); }));
         langBtns.forEach((b) => b.addEventListener('click', () => { state.lang = b.dataset.lang; renderCalc(); }));
         document.querySelectorAll('input[name="urgency"]').forEach((r) => r.addEventListener('change', renderCalc));
+        const setPages = (n) => { state.pages = clampPages(n); pagesInput.value = state.pages; renderCalc(); };
+        document.getElementById('calc-pages-minus').addEventListener('click', () => setPages(state.pages - 1));
+        document.getElementById('calc-pages-plus').addEventListener('click', () => setPages(state.pages + 1));
+        // пока человек печатает, поле не трогаем (можно стереть и ввести «12»); итог считается по допустимому числу
+        pagesInput.addEventListener('input', () => { state.pages = clampPages(pagesInput.value); renderCalc(); });
+        pagesInput.addEventListener('change', () => setPages(pagesInput.value));
         renderCalc();
 
         let lastCalcBlock = '';
@@ -588,6 +620,7 @@
             const block = [
                 `${calc.formDoc}: ${calc.docs[r.doc.id]}`,
                 `${calc.formLang}: ${calc.dir[r.lang.id]}`,
+                `${calc.formPages}: ${r.pages}`,
                 `${calc.formUrgency}: ${(r.urgent ? calc.urgent : calc.standard) + ' (' + readyText(r) + ')'}`,
                 `${calc.formTotal}: ${calc.pricePrefix} ${money(r.total)}`,
             ].join('\n');

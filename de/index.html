@@ -2,7 +2,7 @@
 <html lang="de" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
-    <meta name="robots" content="noindex, nofollow">
+  <meta name="robots" content="noindex, nofollow">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Elena Borichevskaya — notariell beglaubigte Übersetzungen ins Englische und Deutsche</title>
     <meta name="description" content="Übersetzerin im Gebiet Brest, Belarus: aus dem Belarussischen und Russischen ins Englische und Deutsche sowie zwischen Russisch und Belarussisch. Übersetzungen von Dokumenten, auf Wunsch mit notarieller Beglaubigung.">
@@ -77,6 +77,7 @@
         .faq-item.active .faq-icon-v { display: none; } /* открыт — «минус», закрыт — «плюс» */
         .chip[aria-pressed="true"] { background: #0F172A; border-color: #0F172A; color: #FAF9F6; }
         .chip[aria-pressed="true"] .chip-price { color: #D9BE8E; }
+        .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
         #calc-pages-minus[aria-disabled="true"], #calc-pages-plus[aria-disabled="true"] { opacity: .35; cursor: default; }
         #calc-pages::-webkit-inner-spin-button, #calc-pages::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
         #calc-pages { -moz-appearance: textfield; appearance: textfield; }
@@ -460,30 +461,36 @@
 
                 <div class="lg:col-span-7 reveal">
                     <div class="bg-white border border-line rounded-2xl p-6 sm:p-10 shadow-editorial">
-                        <form id="contact-form" data-toggle class="flex flex-col gap-6" novalidate>
+                        <form id="contact-form" data-toggle class="flex flex-col gap-6" action="https://formsubmit.co/hborichevskaya@gmail.com" method="POST" enctype="multipart/form-data" accept-charset="UTF-8">
+                            <!-- служебные поля FormSubmit: тема письма, вид таблицей, без капчи; адрес возврата (_next) и имя в теме добавляет скрипт -->
+                            <input type="hidden" name="_subject" id="form-subject" value="Заявка с сайта (de)">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_captcha" value="false">
+                            <!-- ловушка для ботов: человек это поле не видит и не заполняет -->
+                            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                 <div class="flex flex-col gap-2">
                                     <label for="form-name" class="text-sm font-bold">Ihr Name <span class="text-gold-text" aria-hidden="true">*</span></label>
-                                    <input type="text" id="form-name" name="name" required autocomplete="name" placeholder="z. B. Max" class="w-full min-h-[48px] px-4 rounded-xl bg-paper border border-control placeholder:text-ink-muted focus:bg-white focus:border-ink">
+                                    <input type="text" id="form-name" name="Имя" required autocomplete="name" placeholder="z. B. Max" class="w-full min-h-[48px] px-4 rounded-xl bg-paper border border-control placeholder:text-ink-muted focus:bg-white focus:border-ink">
                                 </div>
                                 <div class="flex flex-col gap-2">
                                     <label for="form-contact" class="text-sm font-bold">Telefon oder Telegram <span class="text-gold-text" aria-hidden="true">*</span></label>
-                                    <input type="text" id="form-contact" name="contact" required autocomplete="tel" placeholder="+375 … oder @username" class="w-full min-h-[48px] px-4 rounded-xl bg-paper border border-control placeholder:text-ink-muted focus:bg-white focus:border-ink">
+                                    <input type="text" id="form-contact" name="Контакт" required autocomplete="tel" placeholder="+375 … oder @username" class="w-full min-h-[48px] px-4 rounded-xl bg-paper border border-control placeholder:text-ink-muted focus:bg-white focus:border-ink">
                                 </div>
                             </div>
                             <div class="flex flex-col gap-2">
                                 <label for="form-comment" class="text-sm font-bold">Kommentar</label>
-                                <textarea id="form-comment" name="comment" rows="4" placeholder="Dokumentart, Sprache, gewünschte Frist…" class="w-full px-4 py-3 rounded-xl bg-paper border border-control placeholder:text-ink-muted focus:bg-white focus:border-ink resize-y"></textarea>
+                                <textarea id="form-comment" name="Комментарий" rows="4" placeholder="Dokumentart, Sprache, gewünschte Frist…" class="w-full px-4 py-3 rounded-xl bg-paper border border-control placeholder:text-ink-muted focus:bg-white focus:border-ink resize-y"></textarea>
                             </div>
                             <div class="flex flex-col gap-2">
                                 <span class="text-sm font-bold" id="form-file-title">Scan oder Foto des Dokuments (optional)</span>
                                 <label for="form-file" id="dropzone" class="flex flex-col items-center justify-center gap-1.5 text-center rounded-xl border-2 border-dashed border-control bg-paper px-4 py-7 cursor-pointer hover:border-gold transition">
                                     <svg class="w-7 h-7 text-gold-text" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4"/><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
                                     <span class="text-[15px] font-semibold">Klicken Sie, um eine Datei zu wählen, oder ziehen Sie sie hierher</span>
-                                    <span class="text-sm text-ink-muted">PDF, JPG, PNG, DOCX — bis 20 MB</span>
-                                    <input id="form-file" type="file" class="sr-only" aria-describedby="form-file-title" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+                                    <span class="text-sm text-ink-muted">PDF, JPG, PNG, DOCX — bis 10 MB</span>
+                                    <input id="form-file" type="file" name="attachment" class="sr-only" aria-describedby="form-file-title" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
                                 </label>
-                                <p id="file-error" data-toggle class="hidden text-sm font-semibold text-[#B91C1C]" role="alert">Bitte wählen Sie eine PDF-, JPG-, PNG-, DOC- oder DOCX-Datei bis 20 MB.</p>
+                                <p id="file-error" data-toggle class="hidden text-sm font-semibold text-[#B91C1C]" role="alert">Bitte wählen Sie eine PDF-, JPG-, PNG-, DOC- oder DOCX-Datei bis 10 MB.</p>
                                 <div id="file-selected-bar" data-toggle class="hidden flex items-center justify-between gap-3 rounded-xl border border-line px-4 py-3 bg-white">
                                     <span id="file-name-display" class="text-sm font-semibold truncate"></span>
                                     <button type="button" id="file-remove-btn" class="text-sm font-semibold text-gold-text hover:underline">Entfernen</button>
@@ -533,7 +540,7 @@
 
     <div id="toast" role="status" class="no-print fixed bottom-40 lg:bottom-8 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-ink text-paper text-sm font-semibold shadow-lg opacity-0 pointer-events-none transition-opacity duration-300"></div>
 
-    <script id="site-data" type="application/json">{"site":{"phoneDisplay":"+375 29 394 57 52","phoneHref":"tel:+375293945752","email":"hborichevskaya@gmail.com","telegramUrl":"https://t.me/Plotniza","whatsappUrl":"https://wa.me/375293945752","viberUrl":"viber://chat?number=%2B375293945752","siteUrl":"https://example.com","currency":"BYN","pricesArePlaceholder":false,"roundTo":1,"urgentMultiplier":1.5,"docs":[{"id":"passport","price":25},{"id":"civil","price":25},{"id":"cert","price":25},{"id":"diploma","price":25},{"id":"poa","price":30},{"id":"supplement","price":35},{"id":"contract","price":35}],"langs":[{"id":"en","mult":1},{"id":"de","mult":1},{"id":"be","mult":1},{"id":"ru","mult":1}],"maxPages":99},"calc":{"title":"Was Ihre Übersetzung kostet","lead":"Wählen Sie Dokument und Optionen — der Preis wird sofort berechnet. Den genauen Betrag nenne ich nach Ansicht des Fotos.","docLabel":"Dokument","langLabel":"Zielsprache","urgencyLabel":"Bearbeitungszeit","standard":"Standard","standardHint":"1–3 Tage","urgent":"Eilauftrag","urgentHint":"in 1 Tag","pricePrefix":"ab","summaryTitle":"Kostenschätzung","rowTranslation":"Übersetzung","rowUrgency":"Eilzuschlag","rowReady":"Fertig","no":"nein","readyStandard":"in 1–3 Tagen","readyUrgent":"in 1 Tag","apply":"Anfrage mit diesen Angaben senden","placeholderNote":"Die Preise sind Beispielwerte und werden noch bestätigt.","docs":{"passport":"Reisepass","civil":"Personenstandsurkunde","cert":"Führungszeugnis","diploma":"Diplom","poa":"Vollmacht","supplement":"Anlage zum Diplom","contract":"Vertrag"},"formDoc":"Dokument","formLang":"Übersetzung","formUrgency":"Bearbeitungszeit","formTotal":"Voraussichtlicher Preis","dir":{"en":"Belarussisch oder Russisch → Englisch","de":"Belarussisch oder Russisch → Deutsch","be":"Russisch → Belarussisch","ru":"Belarussisch → Russisch"},"langHint":"Ins Englische und Deutsche — aus dem Belarussischen oder Russischen; ins Belarussische — aus dem Russischen; ins Russische — aus dem Belarussischen.","note":"Die Preise sind Richtwerte: Der genaue Preis hängt von Umfang und Schwierigkeit des Dokuments, der Anzahl der Stempel und Siegel, der Qualität der Vorlage und zusätzlichen Leistungen ab. Ich nenne ihn nach Ansicht des Fotos — innerhalb von 20 Minuten während der Arbeitszeit.","langs":{"en":"Englisch","de":"Deutsch","be":"Belarussisch","ru":"Russisch"},"pagesLabel":"Wie viele Seiten","pagesHint":"Eine Übersetzungsseite umfasst 1.800 Zeichen inklusive Leer- und Satzzeichen.","pagesLess":"Weniger Seiten","pagesMore":"Mehr Seiten","perPage":"Seite","rowPages":"Seiten","formPages":"Seiten"},"contacts":{"title":"Senden Sie Ihr Dokument für ein Angebot","lead":"Ich antworte innerhalb von 20 Minuten während der Arbeitszeit.","phone":"Telefon","email":"E-Mail","copyEmail":"E-Mail kopieren","copied":"E-Mail kopiert","addressLabel":"Adresse","address":"ul. Vishnevaya 15/1, Kleyniki, Gebiet Brest, Belarus","hoursLabel":"Arbeitszeiten","hours":"Mo–Fr 09:00–20:00 · Sa 10:00–17:00","formName":"Ihr Name","formNamePh":"z. B. Max","formContact":"Telefon oder Telegram","formContactPh":"+375 … oder @username","formComment":"Kommentar","formCommentPh":"Dokumentart, Sprache, gewünschte Frist…","formFile":"Scan oder Foto des Dokuments (optional)","formFileCta":"Klicken Sie, um eine Datei zu wählen, oder ziehen Sie sie hierher","formFileHint":"PDF, JPG, PNG, DOCX — bis 20 MB","formFileRemove":"Entfernen","formError":"Bitte geben Sie Ihren Namen und eine Kontaktmöglichkeit an.","formSubmit":"Kostenloses Angebot anfordern","formConsent":"Mit dem Klick auf die Schaltfläche stimmen Sie der Verarbeitung Ihrer personenbezogenen Daten zu.","successTitle":"Anfrage gesendet","successText":"Vielen Dank! Ich melde mich während der Arbeitszeit innerhalb von 20 Minuten mit dem genauen Preis und der Frist.","successAgain":"Weiteres Dokument senden","formFileError":"Bitte wählen Sie eine PDF-, JPG-, PNG-, DOC- oder DOCX-Datei bis 20 MB."},"locale":"de-DE"}</script>
+    <script id="site-data" type="application/json">{"site":{"phoneDisplay":"+375 29 394 57 52","phoneHref":"tel:+375293945752","email":"hborichevskaya@gmail.com","formEndpoint":"https://formsubmit.co/hborichevskaya@gmail.com","telegramUrl":"https://t.me/Plotniza","whatsappUrl":"https://wa.me/375293945752","viberUrl":"viber://chat?number=%2B375293945752","siteUrl":"https://example.com","currency":"BYN","pricesArePlaceholder":false,"roundTo":1,"urgentMultiplier":1.5,"docs":[{"id":"passport","price":25},{"id":"civil","price":25},{"id":"cert","price":25},{"id":"diploma","price":25},{"id":"poa","price":30},{"id":"supplement","price":35},{"id":"contract","price":35}],"langs":[{"id":"en","mult":1},{"id":"de","mult":1},{"id":"be","mult":1},{"id":"ru","mult":1}],"maxPages":99},"calc":{"title":"Was Ihre Übersetzung kostet","lead":"Wählen Sie Dokument und Optionen — der Preis wird sofort berechnet. Den genauen Betrag nenne ich nach Ansicht des Fotos.","docLabel":"Dokument","langLabel":"Zielsprache","urgencyLabel":"Bearbeitungszeit","standard":"Standard","standardHint":"1–3 Tage","urgent":"Eilauftrag","urgentHint":"in 1 Tag","pricePrefix":"ab","summaryTitle":"Kostenschätzung","rowTranslation":"Übersetzung","rowUrgency":"Eilzuschlag","rowReady":"Fertig","no":"nein","readyStandard":"in 1–3 Tagen","readyUrgent":"in 1 Tag","apply":"Anfrage mit diesen Angaben senden","placeholderNote":"Die Preise sind Beispielwerte und werden noch bestätigt.","docs":{"passport":"Reisepass","civil":"Personenstandsurkunde","cert":"Führungszeugnis","diploma":"Diplom","poa":"Vollmacht","supplement":"Anlage zum Diplom","contract":"Vertrag"},"formDoc":"Dokument","formLang":"Übersetzung","formUrgency":"Bearbeitungszeit","formTotal":"Voraussichtlicher Preis","dir":{"en":"Belarussisch oder Russisch → Englisch","de":"Belarussisch oder Russisch → Deutsch","be":"Russisch → Belarussisch","ru":"Belarussisch → Russisch"},"langHint":"Ins Englische und Deutsche — aus dem Belarussischen oder Russischen; ins Belarussische — aus dem Russischen; ins Russische — aus dem Belarussischen.","note":"Die Preise sind Richtwerte: Der genaue Preis hängt von Umfang und Schwierigkeit des Dokuments, der Anzahl der Stempel und Siegel, der Qualität der Vorlage und zusätzlichen Leistungen ab. Ich nenne ihn nach Ansicht des Fotos — innerhalb von 20 Minuten während der Arbeitszeit.","langs":{"en":"Englisch","de":"Deutsch","be":"Belarussisch","ru":"Russisch"},"pagesLabel":"Wie viele Seiten","pagesHint":"Eine Übersetzungsseite umfasst 1.800 Zeichen inklusive Leer- und Satzzeichen.","pagesLess":"Weniger Seiten","pagesMore":"Mehr Seiten","perPage":"Seite","rowPages":"Seiten","formPages":"Seiten"},"contacts":{"title":"Senden Sie Ihr Dokument für ein Angebot","lead":"Ich antworte innerhalb von 20 Minuten während der Arbeitszeit.","phone":"Telefon","email":"E-Mail","copyEmail":"E-Mail kopieren","copied":"E-Mail kopiert","addressLabel":"Adresse","address":"ul. Vishnevaya 15/1, Kleyniki, Gebiet Brest, Belarus","hoursLabel":"Arbeitszeiten","hours":"Mo–Fr 09:00–20:00 · Sa 10:00–17:00","formName":"Ihr Name","formNamePh":"z. B. Max","formContact":"Telefon oder Telegram","formContactPh":"+375 … oder @username","formComment":"Kommentar","formCommentPh":"Dokumentart, Sprache, gewünschte Frist…","formFile":"Scan oder Foto des Dokuments (optional)","formFileCta":"Klicken Sie, um eine Datei zu wählen, oder ziehen Sie sie hierher","formFileHint":"PDF, JPG, PNG, DOCX — bis 10 MB","formFileRemove":"Entfernen","formError":"Bitte geben Sie Ihren Namen und eine Kontaktmöglichkeit an.","formSubmit":"Kostenloses Angebot anfordern","sending":"Wird gesendet…","formConsent":"Mit dem Klick auf die Schaltfläche stimmen Sie der Verarbeitung Ihrer personenbezogenen Daten zu.","successTitle":"Anfrage gesendet","successText":"Vielen Dank! Ich melde mich während der Arbeitszeit innerhalb von 20 Minuten mit dem genauen Preis und der Frist.","successAgain":"Weiteres Dokument senden","formFileError":"Bitte wählen Sie eine PDF-, JPG-, PNG-, DOC- oder DOCX-Datei bis 10 MB."},"locale":"de-DE"}</script>
     <script>
     document.addEventListener('DOMContentLoaded', () => {
         // ---------- Появление секций (первым: даже при ошибке ниже контент не останется скрытым) ----------
@@ -655,7 +662,7 @@
         const fileBar = document.getElementById('file-selected-bar');
         const dropzone = document.getElementById('dropzone');
         const ALLOWED = /\.(pdf|jpe?g|png|docx?)$/i;
-        const MAX_BYTES = 20 * 1024 * 1024;
+        const MAX_BYTES = 9_500_000; // предел FormSubmit — 10 МБ на всю заявку; запас на текст полей
         const fileError = document.getElementById('file-error');
         function updateFile(file) {
             fileError.classList.add('hidden');
@@ -683,11 +690,20 @@
         });
 
         // ---------- Форма ----------
-        // Отправка пока не подключена к серверу: показываем подтверждение, как в исходной версии.
+        // Заявка уходит письмом через FormSubmit обычной отправкой формы (вложения поддерживаются только так).
+        // После отправки FormSubmit возвращает посетителя на эту же страницу с ?sent=1 — показываем подтверждение.
         const form = document.getElementById('contact-form');
+        // без JS работает проверка браузера (required); со скриптом — своя, с понятным сообщением
+        form.noValidate = true;
         const formError = document.getElementById('form-error');
         const success = document.getElementById('form-success');
         function showForm() { success.classList.add('hidden'); form.classList.remove('hidden'); }
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const submitLabel = submitBtn.textContent;
+        // без таймера: медленная загрузка большого файла не должна снова открывать кнопку (повторная отправка начнёт загрузку заново)
+        const resetSubmit = () => { submitBtn.disabled = false; submitBtn.textContent = submitLabel; };
+        // «Назад» из FormSubmit: браузер может вернуть страницу из кэша с кнопкой «Отправляю…»
+        window.addEventListener('pageshow', resetSubmit);
         form.addEventListener('submit', (e) => {
             e.preventDefault();
             const name = document.getElementById('form-name');
@@ -696,9 +712,22 @@
             [name, contact].forEach((el) => el.setAttribute('aria-invalid', String(missing.includes(el))));
             if (missing.length) { formError.classList.remove('hidden'); missing[0].focus(); return; }
             formError.classList.add('hidden');
+            const back = new URL(location.href); back.search = '?sent=1'; back.hash = 'contacts';
+            let next = form.querySelector('input[name="_next"]');
+            if (!next) { next = document.createElement('input'); next.type = 'hidden'; next.name = '_next'; form.appendChild(next); }
+            next.value = back.href;
+            // имя в теме: иначе Gmail склеит все заявки в одну переписку
+            document.getElementById('form-subject').value = `Заявка с сайта: ${name.value.trim()} (${document.documentElement.lang})`;
+            submitBtn.disabled = true; submitBtn.textContent = contacts.sending;
+            HTMLFormElement.prototype.submit.call(form);
+        });
+        // вернулись от FormSubmit — показываем «Заявка отправлена» и убираем ?sent=1 из адреса
+        if (new URLSearchParams(location.search).get('sent') === '1') {
             form.classList.add('hidden');
             success.classList.remove('hidden');
-        });
+            history.replaceState(null, '', location.pathname + '#contacts');
+            document.getElementById('contacts').scrollIntoView();
+        }
         document.getElementById('form-reset-btn').addEventListener('click', () => { form.reset(); updateFile(null); showForm(); });
 
         form.addEventListener('focusin', () => document.body.classList.add('typing'));
